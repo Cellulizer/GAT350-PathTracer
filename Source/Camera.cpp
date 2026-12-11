@@ -12,6 +12,13 @@ namespace nu
 		return ray;
 	}
 
+	void Camera::SetView(const glm::vec3& eye)
+	{
+		m_eye = eye;
+		CalculateViewport();
+	}
+
+
 	void Camera::CalculateViewport()
 	{
 		float viewportHeight = 2.0f;

@@ -13,6 +13,7 @@ namespace nu {
 		}
 
 		Ray GetRay(const glm::vec2& uv) const;
+		void SetView(const glm::vec3& eye);
 
 	private:
 		void CalculateViewport();

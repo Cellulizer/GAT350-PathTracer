@@ -28,7 +28,7 @@ namespace nu
 					Ray ray = camera.GetRay(uv);
 
 					// Trace the ray and add its color to the pixel's accumulated color.
-					color += Trace(ray, 10); // TODO: Replace with a call to Trace().
+					color += Trace(ray,10); // TODO: Replace with a call to Trace().
 				}
 
 				// Average the accumulated sample colors.

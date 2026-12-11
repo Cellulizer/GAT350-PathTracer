@@ -18,7 +18,7 @@ namespace nu
 		glm::vec3 Trace(const Ray& ray, int depth);
 	private:
 		std::vector<std::unique_ptr<Object>> m_objects;
-		glm::vec3 m_skyTop{ 0.1f, 0.1f, 0.1f };
-		glm::vec3 m_skyBottom{ 0.5f, 0.5f, 0.5f };
+		glm::vec3 m_skyTop{ 0.3f, 0.3f, 0.3f };
+		glm::vec3 m_skyBottom{ 0.8f, 0.8f, 0.8f };
 	};
 }

@@ -1,13 +1,14 @@
 #pragma once
 #include "Object.h"
-
+#include <memory>
+#
 namespace nu
 {
     class Sphere : public Object
     {
     public:
-        Sphere(const glm::vec3& position, float radius, const glm::vec3& color) :
-            Object{ position, color },
+        Sphere(const glm::vec3& position, float radius, std::shared_ptr<Material> material) :
+            Object{ position, material },
             m_radius{ radius }
         {
         }

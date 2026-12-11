@@ -1,5 +1,8 @@
 #pragma once
+#include "Material.h"
 #include <glm/glm.hpp>
+#include <memory>
+
 namespace nu
 {
 	struct Ray
@@ -23,6 +26,6 @@ namespace nu
 		glm::vec3 normal;
 		float t;
 
-		glm::vec3 color;
+		std::shared_ptr<Material> material = nullptr;
 	};
 }

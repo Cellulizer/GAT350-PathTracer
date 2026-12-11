@@ -11,7 +11,7 @@ namespace nu
         hit.t = t;
         hit.point = ray.At(t);
         hit.normal = (hit.point - m_position) / m_radius;
-        hit.color = m_color;
+        hit.material = m_material;
         return true;
     }
 }
